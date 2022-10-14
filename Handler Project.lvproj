@@ -13,8 +13,14 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Handlers" Type="Folder">
-			<Item Name="System Log.lvclass" Type="LVClass" URL="../Handlers/Syslog/System Log.lvclass"/>
+		<Item Name="Docs" Type="Folder" URL="../Docs">
+			<Property Name="NI.DISK" Type="Bool">true</Property>
+		</Item>
+		<Item Name="Config" Type="Folder" URL="../Config">
+			<Property Name="NI.DISK" Type="Bool">true</Property>
+		</Item>
+		<Item Name="Dependencies" Type="Folder" URL="../Dependencies">
+			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
 		<Item Name="UI" Type="Folder">
 			<Item Name="Templates" Type="Folder">
@@ -27,11 +33,9 @@
 				<Item Name="Launch Async Popup.vi" Type="VI" URL="../UI/Launch Async Popup.vi"/>
 			</Item>
 		</Item>
-		<Item Name="Docs" Type="Folder" URL="../Docs">
-			<Property Name="NI.DISK" Type="Bool">true</Property>
-		</Item>
-		<Item Name="Config" Type="Folder" URL="../Config">
-			<Property Name="NI.DISK" Type="Bool">true</Property>
+		<Item Name="Handlers" Type="Folder">
+			<Item Name="System Log.lvclass" Type="LVClass" URL="../Handlers/Syslog/System Log.lvclass"/>
+			<Item Name="DAQ Handler.lvclass" Type="LVClass" URL="../Handlers/DAQ Handler/DAQ Handler.lvclass"/>
 		</Item>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
 		<Item Name="Initialize.vi" Type="VI" URL="../Initialize.vi"/>
@@ -221,6 +225,19 @@
 				<Property Name="Source[0].tag" Type="Ref">/My Computer/Build Specifications/Executable</Property>
 				<Property Name="Source[0].type" Type="Str">EXE</Property>
 				<Property Name="SourceCount" Type="Int">1</Property>
+			</Item>
+			<Item Name="Zipped Source" Type="Zip File">
+				<Property Name="Absolute[0]" Type="Bool">false</Property>
+				<Property Name="BuildName" Type="Str">Zipped Source</Property>
+				<Property Name="Comments" Type="Str"></Property>
+				<Property Name="DestinationID[0]" Type="Str">{08C0F5B6-7F6D-4503-8073-EF5F4800CF28}</Property>
+				<Property Name="DestinationItemCount" Type="Int">1</Property>
+				<Property Name="DestinationName[0]" Type="Str">Destination Directory</Property>
+				<Property Name="IncludedItemCount" Type="Int">1</Property>
+				<Property Name="IncludedItems[0]" Type="Ref">/My Computer</Property>
+				<Property Name="IncludeProject" Type="Bool">true</Property>
+				<Property Name="Path[0]" Type="Path">../../builds/Handler Project/Zipped Source/Handler Project.zip</Property>
+				<Property Name="ZipBase" Type="Str">NI_zipbasedefault</Property>
 			</Item>
 		</Item>
 	</Item>
