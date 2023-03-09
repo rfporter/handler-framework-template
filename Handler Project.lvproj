@@ -32,6 +32,7 @@
 				<Item Name="Launch Subpanel Page.vi" Type="VI" URL="../UI/Launch Subpanel Page.vi"/>
 				<Item Name="Launch Async Popup.vi" Type="VI" URL="../UI/Launch Async Popup.vi"/>
 			</Item>
+			<Item Name="ErrLog Popup.vi" Type="VI" URL="../UI/ErrLog Popup.vi"/>
 		</Item>
 		<Item Name="Handlers" Type="Folder">
 			<Item Name="System Log.lvclass" Type="LVClass" URL="../Handlers/Syslog/System Log.lvclass"/>
