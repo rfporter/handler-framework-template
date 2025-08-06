@@ -34,6 +34,9 @@
 			<Item Name="System Log.lvclass" Type="LVClass" URL="../Handlers/Syslog/System Log.lvclass"/>
 			<Item Name="DAQ Handler.lvclass" Type="LVClass" URL="../Handlers/DAQ Handler/DAQ Handler.lvclass"/>
 		</Item>
+		<Item Name="Utilities" Type="Folder">
+			<Item Name="Get Application Build Version.vi" Type="VI" URL="../Utilities/Get Application Build Version.vi"/>
+		</Item>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
 		<Item Name="Initialize.vi" Type="VI" URL="../Initialize.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
@@ -85,8 +88,8 @@
 				<Item Name="Application Directory.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/file.llb/Application Directory.vi"/>
 				<Item Name="Base64 Support.lvlib" Type="Library" URL="/&lt;vilib&gt;/JDP Science/JDP Science Common Utilities/Base64/Base64 Support.lvlib"/>
 				<Item Name="Tag Engine.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Tag Engine.lvlib"/>
-				<Item Name="Assert Array Dimension Count.vim" Type="VI" URL="/&lt;vilib&gt;/Utility/TypeAssert/Assert Array Dimension Count.vim"/>
 				<Item Name="Tag Watchlist.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Watchlist/Tag Watchlist.lvlib"/>
+				<Item Name="Tag Engine Core.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Tag Engine Core.lvlib"/>
 			</Item>
 			<Item Name="System" Type="VI" URL="System">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
@@ -98,6 +101,7 @@
 				<Property Name="App_INI_aliasGUID" Type="Str">{756FFD15-5DCC-4297-BC35-27BB1FDF90CF}</Property>
 				<Property Name="App_INI_GUID" Type="Str">{EBDD5E13-B1B5-46C2-9E4C-4820E9576859}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
+				<Property Name="App_serverType" Type="Int">1</Property>
 				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{C1263837-B213-4300-BF67-C2E68905227E}</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">Executable</Property>
