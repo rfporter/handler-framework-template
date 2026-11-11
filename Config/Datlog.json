@@ -1,0 +1,36 @@
+{
+  "LogPeriod(ms)":1000,
+  "Delimiter":",",
+  "EnableOnStartup":false,
+  "NewFileOnDateRollover":false,
+  "EnableFileSegmentation":false,
+  "FileSegmentLength(hrs)":8,
+  "Filename":{
+    "DefaultDataDir":"Data",
+    "DefaultDataDirType":"Relative to UserDocuments",
+    "AutoDate":"Prefix",
+    "DateFormatString":"%Y-%m-%d_",
+    "DefaultPrefix":"IOLog_",
+    "DefaultDescriptor":"Data",
+    "SegmentFormatString":"_SEG%03d",
+    "FileType":"csv"
+  },
+  "AbsoluteTime":{
+    "Enable":true,
+    "HeaderText":"Timestamp",
+    "FormatString":"%Y-%m-%d %H:%M:%S%1u"
+  },
+  "RelativeTime":{
+    "Enable":true,
+    "HeaderText":"Relative Time [s]",
+    "FormatString":"%0.1f",
+    "StartTimeSource":"LogCreationTime"
+  },
+  "TagList":[
+    {
+      "TagName":"DAQ1:MyTag",
+      "HeaderText":"Test1 [mm]",
+      "FormatString":"%d"
+    }
+  ]
+}

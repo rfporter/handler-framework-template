@@ -14,7 +14,9 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Docs" Type="Folder"/>
-		<Item Name="Config" Type="Folder"/>
+		<Item Name="Config" Type="Folder">
+			<Item Name="Datlog.json" Type="Document" URL="../Config/Datlog.json"/>
+		</Item>
 		<Item Name="Dependencies" Type="Folder" URL="../Dependencies">
 			<Property Name="NI.DISK" Type="Bool">true</Property>
 		</Item>
@@ -33,6 +35,7 @@
 		<Item Name="Handlers" Type="Folder">
 			<Item Name="System Log.lvclass" Type="LVClass" URL="../Handlers/Syslog/System Log.lvclass"/>
 			<Item Name="DAQ Handler.lvclass" Type="LVClass" URL="../Handlers/DAQ Handler/DAQ Handler.lvclass"/>
+			<Item Name="CSV Log Handler.lvclass" Type="LVClass" URL="../Handlers/IOLog/Handler/CSV Log Handler.lvclass"/>
 		</Item>
 		<Item Name="Utilities" Type="Folder">
 			<Item Name="Get Application Build Version.vi" Type="VI" URL="../Utilities/Get Application Build Version.vi"/>
@@ -90,6 +93,10 @@
 				<Item Name="Tag Engine.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Tag Engine.lvlib"/>
 				<Item Name="Tag Watchlist.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Watchlist/Tag Watchlist.lvlib"/>
 				<Item Name="Tag Engine Core.lvlib" Type="Library" URL="/&lt;vilib&gt;/Tag Engine/Tag Engine Core.lvlib"/>
+				<Item Name="Create File and Containing Folders.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Create File and Containing Folders.vi"/>
+				<Item Name="Create Directory Recursive.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Create Directory Recursive.vi"/>
+				<Item Name="Delimited String to 1D String Array.vi" Type="VI" URL="/&lt;vilib&gt;/AdvancedString/Delimited String to 1D String Array.vi"/>
+				<Item Name="Get File Extension.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Get File Extension.vi"/>
 			</Item>
 			<Item Name="System" Type="VI" URL="System">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
